@@ -1,7 +1,13 @@
 ## What I understood today...
- 1) As per the Azure Role Based Access Control (RBAC), the contributor on a resource group cannot grant access to other, Only Owner have such feature access. It is based on least privilege principal basically that help to manage access and reduce unnecessary operational risk.
- 2) It is solely for security purpose and it ensures proper access management and admin can give access to groups and can alter it easily when needed.
- 3) We can check cost of sandbox through following steps: Azure Portal → Cost Management + Billing → Cost Management → Cost analysis 
+ 1) If someone is Contributor on a resource group, can they grant access to others? Why or why not?
+
+	As per the Azure Role Based Access Control (RBAC), the contributor on a resource group cannot grant access to other, Only Owner have such feature access. It is based on least privilege principal basically that help to manage access and reduce unnecessary operational risk.
+ 2) Why does the project prefer groups over individual role assignments?
+	
+	It is solely for security purpose and it ensures proper access management and admin can give access to groups and can alter it easily when needed.
+ 3) Where would you look to see what your sandbox has cost so far?
+	
+	We can check cost of sandbox through following steps: Azure Portal → Cost Management + Billing → Cost Management → Cost analysis 
 
 #### Que.: Why we never give business users workspace access?
 Ans.: There are 4-5 reasons for not granting workspace access to business user
